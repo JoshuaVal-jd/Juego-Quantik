@@ -1,0 +1,3 @@
+# Revisión del código
+
+Se revisaron las funciones de persistencia, validación de jugadas, búsqueda de movimientos y finalización. Se añadieron validaciones de longitud y caracteres del tablero y búsqueda de victoria inmediata. No se comprueba la alcanzabilidad de un tablero editado manualmente ni se garantiza escritura atómica o respaldo ante fallos de disco. La detección de final por falta de movimientos depende de la búsqueda de jugadas legales. La ejecución y compatibilidad exacta con Caml Light siguen pendientes porque no se dispone del intérprete. No se afirma haber realizado pruebas dinámicas.
